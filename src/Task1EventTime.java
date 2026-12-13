@@ -46,7 +46,7 @@ public class Task1EventTime {
         long[] temp = new long[array.length];
         int[] count = new int[10];
 
-        // один проход на каждый разряд: единицы, десятки, сотни...
+        // один проход на каждый разряд: единицы, десятки, сотни и т.д.
         for (long digit = 1; max / digit > 0; digit *= 10) {
             // считаем сколько чисел имеет каждую цифру в текущем разряде
             for (int d = 0; d < 10; d++) {
