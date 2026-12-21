@@ -2,9 +2,9 @@ import java.util.Scanner;
 
 public class Task3Pixels {
     public static void main(String[] args) {
-        // читаем весь ввод и убираем скобки и запятые
+        // читаем одну строку и убираем скобки и запятые
         Scanner scanner = new Scanner(System.in);
-        String input = scanner.useDelimiter("\\A").hasNext() ? scanner.next() : "";
+        String input = scanner.hasNextLine() ? scanner.nextLine() : "";
         String[] tokens = input.replaceAll("[\\[\\],]", " ").trim().split("\\s+");
 
         int n = tokens.length;
